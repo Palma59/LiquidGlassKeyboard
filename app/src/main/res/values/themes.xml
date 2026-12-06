@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.Liquid" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@drawable/bg_settings</item>
+        <item name="android:colorAccent">#8B5CF6</item>
+        <item name="android:statusBarColor">#070A14</item>
+        <item name="android:navigationBarColor">#070A14</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
