@@ -11,7 +11,7 @@ import android.view.Choreographer
 import android.view.MotionEvent
 import android.view.View
 import android.view.WindowManager
-import android.view.inputmethod.InputMethodService
+import android.inputmethodservice.InputMethodService
 import java.util.Locale
 import java.util.function.Consumer
 import kotlin.math.abs
