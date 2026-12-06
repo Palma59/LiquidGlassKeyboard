@@ -559,7 +559,7 @@ class GlassKeyboardView(context: Context) : View(context),
             else if (Build.VERSION.SDK_INT >= 26)
                 v.vibrate(VibrationEffect.createOneShot(if (light) 6L else 12L, VibrationEffect.DEFAULT_AMPLITUDE))
             else @Suppress("DEPRECATION") v.vibrate(if (light) 6L else 12L)
-        } catch (_: Exception) {}
+        } catch (ignored: Exception) {}
     }
 
     private fun playSound(k: K) {
